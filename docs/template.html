@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ФК «Барселона» — оптимальный стартовый состав</title>
+<style>
+:root{--bg:#fafaf7;--fg:#1c1c1a;--mut:#6b6b66;--card:#fff;--line:#dcdcd4;--acc:#a50044}
+@media(prefers-color-scheme:dark){:root{--bg:#161614;--fg:#eeeee8;--mut:#a0a09a;--card:#22221f;--line:#3a3a35}}
+*{box-sizing:border-box}body{margin:0;font:14px/1.45 system-ui,sans-serif;background:var(--bg);color:var(--fg);padding:16px;max-width:980px;margin:auto}
+h1{font-size:18px;margin:0 0 2px}.hd{display:flex;gap:14px;align-items:center;margin-bottom:12px}.hd .sub{margin:0}.logo{width:64px;height:64px;flex:none}.logo img,.logo svg{width:100%;height:100%;object-fit:contain}.sub{color:var(--mut);font-size:12px;margin-bottom:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:12px}
+.ctl{display:flex;flex-wrap:wrap;gap:14px;align-items:center}.ctl label{font-size:12px;color:var(--mut)}
+#bud{flex:1;min-width:220px}.big{font-size:20px;font-weight:600}
+select,button{font:inherit;padding:4px 8px;border:1px solid var(--line);border-radius:6px;background:var(--card);color:var(--fg);cursor:pointer}
+.kpis{display:flex;flex-wrap:wrap;gap:18px;margin-top:8px;font-size:13px}.kpis b{font-size:15px}
+.pitch{position:relative;aspect-ratio:4/3.1;border-radius:10px;background:repeating-linear-gradient(0deg,#2f7d3c 0 9%,#2a7236 9% 18%);border:2px solid #fff3;overflow:hidden}
+.pitch:before{content:"";position:absolute;inset:3%;border:2px solid #fff6}
+.pitch:after{content:"";position:absolute;left:3%;right:3%;top:50%;border-top:2px solid #fff6}
+.pl{position:absolute;transform:translate(-50%,-50%);text-align:center;width:104px;color:#fff;font-size:11px;line-height:1.2;z-index:2}
+.dot{width:34px;height:34px;margin:0 auto 2px;border-radius:50%;border:3px solid #fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:11px;position:relative}
+.GK .dot{background:#e8b800;color:#000}.DF .dot{background:#1d5fb4}.MF .dot{background:#a50044}.FW .dot{background:#d33}
+.new .dot{box-shadow:0 0 0 4px #ffe600,0 0 14px 6px #ffe600aa}
+.nm{font-weight:600;text-shadow:0 1px 2px #000}.sm{opacity:.9;text-shadow:0 1px 2px #000}
+.rc{position:absolute;top:-8px;right:-14px;width:13px;height:18px;background:#e00;border:1px solid #fff;border-radius:2px;padding:0;cursor:pointer}
+.rc:hover{transform:scale(1.25)}
+.bench{display:flex;flex-wrap:wrap;gap:8px;font-size:12px}.bench span{border:1px solid var(--line);border-radius:6px;padding:3px 8px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{padding:5px 6px;border-bottom:1px solid var(--line);text-align:right}
+th:nth-child(-n+3),td:nth-child(-n+3){text-align:left}th{color:var(--mut);font-weight:500;font-size:12px}
+tfoot td{font-weight:600;border-top:2px solid var(--line)}
+#log{font-size:13px;min-height:20px}.warn{color:#c62828}.note{font-size:11px;color:var(--mut)}
+</style></head><body>
+<div class="hd"><div class="logo">/*LOGO*/</div><div><h1>ФК «Барселона»: оптимальный стартовый состав 2024/25, схема 1-4-4-2</h1>
+<div class="sub">ILP: max Σ rᵢxᵢ при 1 GK, 4 DF, 4 MF, 2 FW и Σ зарплат за сезон ≤ B. Кандидаты и прогнозы — из ML-части, зарплаты синтетические (SEED = <span id="seed"></span>).</div></div></div>
+
+<div class="card"><div class="ctl">
+ <div><label>Бюджет B, млн € в год</label><div class="big"><span id="bv"></span> млн €</div></div>
+ <input type="range" id="bud" min="/*BMIN*/" max="/*BMAX*/" step="1" value="/*BVAL*/">
+ <div><label>Рейтинг игрока</label><br><select id="rm"><option value="model">model: min-max среди кандидатов</option><option value="ml">ml: готовый S из ML-части</option></select></div>
+ <div><label>Режим после красной карточки</label><br><select id="mode">
+  <option value="A">A: полная пересборка</option><option value="B">B: только добавить игрока</option><option value="C">C: закреплённый запасной</option></select></div>
+ <button id="reset">Сбросить карточки</button></div>
+ <div class="kpis"><span>Z = <b id="kz"></b></span><span>Затраты: <b id="kc"></b></span><span>Остаток бюджета: <b id="kr"></b></span><span>Бюджет активен: <b id="kb"></b></span><span>Z без бюджета: <b id="ku"></b></span></div>
+</div>
+
+<div class="card"><div id="log"></div><div class="pitch" id="pitch"></div>
+ <div class="note" style="margin-top:6px">Красный прямоугольник у игрока — «красная карточка». Жёлтое свечение — игрок, которого не было в предыдущем составе.</div></div>
+
+<div class="card"><b>Лучший запасной по позициям</b> <div class="bench" id="bench" style="margin-top:6px"></div></div>
+
+<div class="card"><table><thead><tr><th>Поз.</th><th>Игрок</th><th>Возраст</th><th>Rating (model)</th><th>S (ml)</th><th>Прогноз минут</th><th>ЗП за матч, €</th><th>ЗП за сезон, € млн</th></tr></thead>
+<tbody id="tb"></tbody><tfoot id="tf"></tfoot></table></div>
+
+<script>
+const DATA=/*DATA*/, SEED=/*SEED*/, MATCHES=38, FORM={GK:1,DF:4,MF:4,FW:2}, ORDER=['GK','DF','MF','FW'];
+const P=DATA.players; P.forEach((p,i)=>{p.id=i;p.cost=p.salary*MATCHES});
+const $=id=>document.getElementById(id), M=x=>(x/1e6).toFixed(1);
+let banned=new Set(), squad=[], bench={}, log='', prev=[], newIds=new Set();
+const rate=p=>$('rm').value==='model'?p.rating:p.s;
+
+function combos(a,k){const out=[];(function r(s,c){if(c.length===k){out.push(c.slice());return}for(let i=s;i<a.length;i++){c.push(a[i]);r(i+1,c);c.pop()}})(0,[]);return out}
+function prune(list,B){list=list.filter(x=>x.cost<=B).sort((a,b)=>a.cost-b.cost||b.z-a.z);const o=[];let best=-Infinity;for(const x of list)if(x.z>best+1e-12){o.push(x);best=x.z}return o}
+function frontier(pos,B,bn){const pool=P.filter(p=>p.pos===pos&&!bn.has(p.id));
+  return prune(combos(pool,FORM[pos]).map(c=>({ids:c.map(p=>p.id),cost:c.reduce((s,p)=>s+p.cost,0),z:c.reduce((s,p)=>s+rate(p),0)})),B)}
+function solve(B,bn){let acc=[{ids:[],cost:0,z:0}];
+  for(const pos of ['GK','FW','MF','DF']){const f=frontier(pos,B,bn);if(!f.length)return null;
+    const nx=[];for(const a of acc)for(const b of f)nx.push({ids:a.ids.concat(b.ids),cost:a.cost+b.cost,z:a.z+b.z});acc=prune(nx,B)}
+  return acc.length?acc[acc.length-1]:null}
+function solveFree(bn){let z=0;for(const pos of ORDER){const r=P.filter(p=>p.pos===pos&&!bn.has(p.id)).map(rate).sort((a,b)=>b-a);z+=r.slice(0,FORM[pos]).reduce((s,x)=>s+x,0)}return z}
+const costOf=ids=>ids.reduce((s,i)=>s+P[i].cost,0), zOf=ids=>ids.reduce((s,i)=>s+rate(P[i]),0);
+function calcBench(sq){const b={};for(const pos of ORDER){const c=P.filter(p=>p.pos===pos&&!banned.has(p.id)&&!sq.includes(p.id)).sort((a,b)=>rate(b)-rate(a));b[pos]=c[0]?c[0].id:null}return b}
+const B=()=>(+$('bud').value)*1e6;
+
+function fresh(msg){const s=solve(B(),banned);prev=squad.slice();squad=s?s.ids:[];
+  newIds=new Set(squad.filter(i=>!prev.includes(i)));if(!prev.length)newIds=new Set();
+  bench=calcBench(squad);log=msg+(s?'':' <span class="warn">При таком бюджете допустимого состава нет.</span>');render()}
+
+function redCard(id){const before=squad.slice(),bb={...bench},pos=P[id].pos,mode=$('mode').value;
+  banned.add(id);const rem=before.filter(i=>i!==id),room=B()-costOf(rem);let out,how;
+  const addBest=()=>{const c=P.filter(p=>p.pos===pos&&!banned.has(p.id)&&!rem.includes(p.id)&&p.cost<=room).sort((a,b)=>rate(b)-rate(a))[0];return c?rem.concat(c.id):null};
+  if(mode==='A'){const s=solve(B(),banned);out=s?s.ids:null;how='A (полная пересборка)'}
+  else if(mode==='C'&&bb[pos]!=null&&P[bb[pos]].cost<=room&&!banned.has(bb[pos])){out=rem.concat(bb[pos]);how='C (запасной)'}
+  else{out=addBest();how=mode==='C'?'C→B (запасной не влез в бюджет)':'B (дополнение)'}
+  const zb=zOf(before);
+  if(!out){squad=rem;newIds=new Set();bench=calcBench(squad);log=`Красная карточка: <b>${P[id].name}</b>. Вариант ${how}: допустимой замены в рамках бюджета нет, играем вдесятером.`;render();return}
+  prev=before;squad=out;const kappa=out.filter(i=>rem.includes(i)).length,delta=10-kappa;
+  newIds=new Set(out.filter(i=>!before.includes(i)));bench=calcBench(squad);
+  const names=[...newIds].map(i=>P[i].name).join(', ');
+  const dropped=rem.filter(i=>!out.includes(i)).map(i=>P[i].name).join(', ');
+  log=`Красная карточка: <b>${P[id].name}</b> (${pos}). Вариант ${how}: δ = ${delta}, ΔZ = ${(zb-zOf(out)).toFixed(2)}. Вошли: ${names||'—'}.`+(dropped?` Выбыли из основы: ${dropped}.`:'');
+  render()}
+
+function render(){const pit=$('pitch');pit.innerHTML='';
+  const rowY={FW:15,MF:38,DF:62,GK:86};
+  for(const pos of ORDER){const ids=squad.filter(i=>P[i].pos===pos);ids.forEach((id,k)=>{const p=P[id],x=100*(k+1)/(ids.length+1);
+    const d=document.createElement('div');d.className='pl '+pos+(newIds.has(id)?' new':'');d.style.left=x+'%';d.style.top=rowY[pos]+'%';
+    d.innerHTML=`<div class="dot"><span style="font-size:10px">${rate(p).toFixed(2)}</span><button class="rc" title="Красная карточка"></button></div><div class="nm">${p.name}</div><div class="sm">${M(p.cost)} млн</div>`;
+    d.querySelector('.rc').onclick=()=>redCard(id);pit.appendChild(d)})}
+  const c=costOf(squad),z=zOf(squad),zu=solveFree(banned);
+  $('bv').textContent=$('bud').value;$('kz').textContent=z.toFixed(2);$('kc').textContent=M(c)+' млн';$('kr').textContent=M(B()-c)+' млн';
+  $('ku').textContent=zu.toFixed(2);$('kb').textContent=z<zu-1e-9?'да':'нет';$('log').innerHTML=log;
+  $('bench').innerHTML=ORDER.map(pos=>`<span>${pos}: ${bench[pos]!=null?P[bench[pos]].name+' ('+rate(P[bench[pos]]).toFixed(1)+', '+M(P[bench[pos]].cost)+' млн)':'—'}</span>`).join('');
+  const rows=ORDER.flatMap(pos=>squad.filter(i=>P[i].pos===pos));
+  $('tb').innerHTML=rows.map(i=>{const p=P[i];return `<tr><td>${p.pos}</td><td>${p.name}</td><td>${p.age}</td><td>${p.rating.toFixed(3)}</td><td>${p.s.toFixed(2)}</td><td>${Math.round(p.min)}</td><td>${p.salary.toLocaleString('ru')}</td><td>${M(p.cost)}</td></tr>`}).join('');
+  $('tf').innerHTML=`<tr><td colspan="3">Итого (${squad.length} игроков)</td><td></td><td>${rows.reduce((s,i)=>s+P[i].rating,0).toFixed(2)}</td><td>${rows.reduce((s,i)=>s+P[i].s,0).toFixed(2)}</td><td></td><td></td><td>${M(c)} из ${M(B())}</td></tr>`}
+
+$('seed').textContent=SEED;
+$('bud').oninput=()=>{newIds=new Set();fresh('Бюджет изменён: состав пересчитан'+(banned.size?` (удалённые игроки: ${banned.size})`:'')+'.')};
+$('rm').onchange=()=>fresh('Режим рейтинга изменён.');
+$('reset').onclick=()=>{banned.clear();squad=[];fresh('Карточки сброшены, состав пересчитан.')};
+fresh('Оптимальный состав при заданном бюджете.');
+</script></body></html>
