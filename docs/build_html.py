@@ -4,7 +4,7 @@
 Запуск: python build_html.py"""
 import json, base64, os
 
-BUDGET_MIN, BUDGET_MAX, BUDGET_DEFAULT = 100, 205, 127   # млн € в год (127 ≈ B из основного сценария ноутбука)
+BUDGET_MIN, BUDGET_MAX, BUDGET_DEFAULT = 50, 205, 127   # млн € в год (127 ≈ B из основного сценария ноутбука)
 
 rep = json.load(open("optimization/output/run_report.json", encoding="utf-8"))
 players = [dict(name=c["player"], pos=c["pos"], age=c["age_next"], min=c["min_pred"],
