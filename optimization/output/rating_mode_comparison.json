@@ -1,0 +1,29 @@
+{
+  "main_scenario": {
+    "scenario_id": 0,
+    "salary_seed": 42,
+    "budget_share": 0.75,
+    "budget_eur": 126888441,
+    "feasible_model": true,
+    "feasible_ml": true,
+    "same_squad": false,
+    "overlap": 9.0,
+    "only_model": "Iñigo Martínez; Sergi Roberto",
+    "only_ml": "Andreas Christensen; Marc Casado",
+    "loss_in_model_rating": 0.013607338577271477,
+    "loss_in_ml_rating": 0.14964755496135584,
+    "share_delta0_A_model": 0.52,
+    "mean_delta_A_model": 0.48,
+    "share_delta0_A_ml": 0.14,
+    "mean_delta_A_ml": 0.98
+  },
+  "grid_share_scenarios_with_different_squads": 0.7241379310344828,
+  "grid_by_budget_share": {
+    "0.5": 0.11764705882352941,
+    "0.6": 0.3684210526315789,
+    "0.7": 0.75,
+    "0.8": 1.0,
+    "0.9": 1.0,
+    "1.0": 1.0
+  }
+}

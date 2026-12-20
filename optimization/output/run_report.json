@@ -1,0 +1,5957 @@
+{
+  "meta": {
+    "team": "Barcelona",
+    "forecast_season": "2024-25",
+    "formation": {
+      "GK": 1,
+      "DF": 4,
+      "MF": 4,
+      "FW": 2
+    },
+    "rating_mode": "model",
+    "seed": 42,
+    "salary_seed": 42,
+    "budget_share": 0.75,
+    "budget_eur": 126888441,
+    "matches_per_season": 38,
+    "n_runs": 50,
+    "n_salary_seeds": 20,
+    "scenario_id": 0
+  },
+  "candidates": [
+    {
+      "id": 0,
+      "player": "Iñaki Peña",
+      "pos": "GK",
+      "age_next": 25,
+      "min_pred": 1324.6497502102786,
+      "rating": 0.0,
+      "S_ml": 0.212714513776331,
+      "salary_per_match_eur": 92002,
+      "salary_season_eur": 3496076,
+      "metrics": {
+        "Saves_pct_pred": 65.60825111258079,
+        "CS_pct_pred": 29.70789135594244,
+        "GA_90_pred": 1.3787059908848425
+      },
+      "in_main": false,
+      "in_bench": true
+    },
+    {
+      "id": 1,
+      "player": "Marc-André ter Stegen",
+      "pos": "GK",
+      "age_next": 32,
+      "min_pred": 2572.1165322080665,
+      "rating": 1.0,
+      "S_ml": 2.355930119593535,
+      "salary_per_match_eur": 391219,
+      "salary_season_eur": 14866322,
+      "metrics": {
+        "Saves_pct_pred": 71.86821044809336,
+        "CS_pct_pred": 38.07720343331426,
+        "GA_90_pred": 0.9506821533324294
+      },
+      "in_main": true,
+      "in_bench": false
+    },
+    {
+      "id": 2,
+      "player": "Alejandro Balde",
+      "pos": "DF",
+      "age_next": 20,
+      "min_pred": 1396.6174258674369,
+      "rating": 0.36821212682013715,
+      "S_ml": -1.222095876310672,
+      "salary_per_match_eur": 339048,
+      "salary_season_eur": 12883824,
+      "metrics": {
+        "TklInt_90_pred": 1.81357518009782,
+        "Blk_90_pred": 0.9748451496642164,
+        "Clr_90_pred": 1.4276719352108895,
+        "Aerial_pct_pred": 50.98094791612005
+      },
+      "in_main": false,
+      "in_bench": false
+    },
+    {
+      "id": 3,
+      "player": "Andreas Christensen",
+      "pos": "DF",
+      "age_next": 28,
+      "min_pred": 1856.3502872357992,
+      "rating": 0.5946797105384156,
+      "S_ml": -0.5092620095930134,
+      "salary_per_match_eur": 244790,
+      "salary_season_eur": 9302020,
+      "metrics": {
+        "TklInt_90_pred": 1.734497674735441,
+        "Blk_90_pred": 0.9799212813258704,
+        "Clr_90_pred": 2.1921468721384296,
+        "Aerial_pct_pred": 65.97242602344643
+      },
+      "in_main": false,
+      "in_bench": true
+    },
+    {
+      "id": 4,
+      "player": "Héctor Fort",
+      "pos": "DF",
+      "age_next": 17,
+      "min_pred": 1218.5400601306162,
+      "rating": 0.4324645633614997,
+      "S_ml": -1.2492417206087727,
+      "salary_per_match_eur": 242228,
+      "salary_season_eur": 9204664,
+      "metrics": {
+        "TklInt_90_pred": 2.157402592702555,
+        "Blk_90_pred": 1.0025832068573974,
+        "Clr_90_pred": 1.8368979970891024,
+        "Aerial_pct_pred": 39.28509063291733
+      },
+      "in_main": false,
+      "in_bench": false
+    },
+    {
+      "id": 5,
+      "player": "Iñigo Martínez",
+      "pos": "DF",
+      "age_next": 33,
+      "min_pred": 1372.2405675136763,
+      "rating": 0.6164293088552004,
+      "S_ml": -0.5595083352059148,
+      "salary_per_match_eur": 428208,
+      "salary_season_eur": 16271904,
+      "metrics": {
+        "TklInt_90_pred": 1.6878042847296937,
+        "Blk_90_pred": 0.9287268555614352,
+        "Clr_90_pred": 3.1434927925714926,
+        "Aerial_pct_pred": 60.055559790596575
+      },
+      "in_main": true,
+      "in_bench": false
+    },
+    {
+      "id": 6,
+      "player": "João Cancelo",
+      "pos": "DF",
+      "age_next": 30,
+      "min_pred": 1870.607809469109,
+      "rating": 0.6512828634670015,
+      "S_ml": -0.6267030519771515,
+      "salary_per_match_eur": 90558,
+      "salary_season_eur": 3441204,
+      "metrics": {
+        "TklInt_90_pred": 2.21896368882206,
+        "Blk_90_pred": 1.086884056369413,
+        "Clr_90_pred": 2.158699994982088,
+        "Aerial_pct_pred": 49.1453143754934
+      },
+      "in_main": true,
+      "in_bench": false
+    },
+    {
+      "id": 7,
+      "player": "Jules Koundé",
+      "pos": "DF",
+      "age_next": 25,
+      "min_pred": 2074.5282374304525,
+      "rating": 0.31711359911280323,
+      "S_ml": -1.2120135064109223,
+      "salary_per_match_eur": 357750,
+      "salary_season_eur": 13594500,
+      "metrics": {
+        "TklInt_90_pred": 1.4724358590335085,
+        "Blk_90_pred": 0.7643579408826462,
+        "Clr_90_pred": 2.361683374186386,
+        "Aerial_pct_pred": 59.54124238152433
+      },
+      "in_main": false,
+      "in_bench": false
+    },
+    {
+      "id": 8,
+      "player": "Marcos Alonso",
+      "pos": "DF",
+      "age_next": 33,
+      "min_pred": 816.1486217282467,
+      "rating": 0.568799545381409,
+      "S_ml": -0.9168262868485798,
+      "salary_per_match_eur": 141042,
+      "salary_season_eur": 5359596,
+      "metrics": {
+        "TklInt_90_pred": 2.3646260259059755,
+        "Blk_90_pred": 1.0529050983522936,
+        "Clr_90_pred": 1.992899354745028,
+        "Aerial_pct_pred": 41.20432627072686
+      },
+      "in_main": false,
+      "in_bench": false
+    },
+    {
+      "id": 9,
+      "player": "Pau Cubarsí",
+      "pos": "DF",
+      "age_next": 17,
+      "min_pred": 1863.6218757497825,
+      "rating": 0.7455424190153879,
+      "S_ml": -0.3437430559814831,
+      "salary_per_match_eur": 94155,
+      "salary_season_eur": 3577890,
+      "metrics": {
+        "TklInt_90_pred": 1.8663624607350608,
+        "Blk_90_pred": 1.08265832676594,
+        "Clr_90_pred": 3.132171765830942,
+        "Aerial_pct_pred": 55.92156069064942
+      },
+      "in_main": true,
+      "in_bench": false
+    },
+    {
+      "id": 10,
+      "player": "Ronald Araújo",
+      "pos": "DF",
+      "age_next": 25,
+      "min_pred": 1966.562080524669,
+      "rating": 0.7363721951993996,
+      "S_ml": -0.2163243214894395,
+      "salary_per_match_eur": 283071,
+      "salary_season_eur": 10756698,
+      "metrics": {
+        "TklInt_90_pred": 1.6404917231764578,
+        "Blk_90_pred": 1.008550688340219,
+        "Clr_90_pred": 3.258670694695618,
+        "Aerial_pct_pred": 65.99612258294061
+      },
+      "in_main": true,
+      "in_bench": false
+    },
+    {
+      "id": 11,
+      "player": "Fermin López",
+      "pos": "MF",
+      "age_next": 21,
+      "min_pred": 1576.066818750039,
+      "rating": 0.21301311437827114,
+      "S_ml": 0.2778806011975466,
+      "salary_per_match_eur": 479347,
+      "salary_season_eur": 18215186,
+      "metrics": {
+        "KP_90_pred": 1.2927496132342888,
+        "Pass_pct_pred": 79.6798076798345,
+        "PrgP_90_pred": 4.814282700207473,
+        "Ast_90_pred": 0.169866349173521
+      },
+      "in_main": false,
+      "in_bench": false
+    },
+    {
+      "id": 12,
+      "player": "Frenkie de Jong",
+      "pos": "MF",
+      "age_next": 27,
+      "min_pred": 1665.25461569666,
+      "rating": 0.6090301432962846,
+      "S_ml": 1.2484913802869904,
+      "salary_per_match_eur": 374524,
+      "salary_season_eur": 14231912,
+      "metrics": {
+        "KP_90_pred": 1.1554898874255477,
+        "Pass_pct_pred": 91.45089331467318,
+        "PrgP_90_pred": 8.642005513782296,
+        "Ast_90_pred": 0.1111645984985315
+      },
+      "in_main": true,
+      "in_bench": false
+    },
+    {
+      "id": 13,
+      "player": "Gavi",
+      "pos": "MF",
+      "age_next": 19,
+      "min_pred": 1409.5920938906072,
+      "rating": 0.26282284195641065,
+      "S_ml": 0.2601369393588387,
+      "salary_per_match_eur": 385618,
+      "salary_season_eur": 14653484,
+      "metrics": {
+        "KP_90_pred": 0.9436945905470032,
+        "Pass_pct_pred": 88.8386069702437,
+        "PrgP_90_pred": 5.369613483333235,
+        "Ast_90_pred": 0.0792245698232261
+      },
+      "in_main": false,
+      "in_bench": false
+    },
+    {
+      "id": 14,
+      "player": "Marc Casado",
+      "pos": "MF",
+      "age_next": 20,
+      "min_pred": 616.791282835895,
+      "rating": 0.3352676439313821,
+      "S_ml": 0.5734016959069148,
+      "salary_per_match_eur": 366538,
+      "salary_season_eur": 13928444,
+      "metrics": {
+        "KP_90_pred": 1.3010949604590154,
+        "Pass_pct_pred": 84.74440247119088,
+        "PrgP_90_pred": 6.981681989152237,
+        "Ast_90_pred": 0.0798471696823145
+      },
+      "in_main": false,
+      "in_bench": true
+    },
+    {
+      "id": 15,
+      "player": "Oriol Romeu",
+      "pos": "MF",
+      "age_next": 32,
+      "min_pred": 1105.6817615198725,
+      "rating": 0.17767203759172528,
+      "S_ml": 0.0338565077845222,
+      "salary_per_match_eur": 396510,
+      "salary_season_eur": 15067380,
+      "metrics": {
+        "KP_90_pred": 0.8456975324828409,
+        "Pass_pct_pred": 87.29528785945728,
+        "PrgP_90_pred": 5.05819733405181,
+        "Ast_90_pred": 0.0669703742763637
+      },
+      "in_main": false,
+      "in_bench": false
+    },
+    {
+      "id": 16,
+      "player": "Pedri",
+      "pos": "MF",
+      "age_next": 21,
+      "min_pred": 1564.8665537565914,
+      "rating": 0.5506429612620036,
+      "S_ml": 1.187095718436441,
+      "salary_per_match_eur": 277280,
+      "salary_season_eur": 10536640,
+      "metrics": {
+        "KP_90_pred": 1.7097498174487251,
+        "Pass_pct_pred": 85.75351289680239,
+        "PrgP_90_pred": 6.71486315155548,
+        "Ast_90_pred": 0.1856065686315346
+      },
+      "in_main": true,
+      "in_bench": false
+    },
+    {
+      "id": 17,
+      "player": "Sergi Roberto",
+      "pos": "MF",
+      "age_next": 32,
+      "min_pred": 1227.4069953756612,
+      "rating": 0.32712538419186993,
+      "S_ml": 0.4740004665584604,
+      "salary_per_match_eur": 108985,
+      "salary_season_eur": 4141430,
+      "metrics": {
+        "KP_90_pred": 1.0420317872682383,
+        "Pass_pct_pred": 87.84288268462612,
+        "PrgP_90_pred": 6.233281037661058,
+        "Ast_90_pred": 0.0893407984342725
+      },
+      "in_main": true,
+      "in_bench": false
+    },
+    {
+      "id": 18,
+      "player": "İlkay Gündoğan",
+      "pos": "MF",
+      "age_next": 33,
+      "min_pred": 2535.1052325019004,
+      "rating": 0.8246834766330113,
+      "S_ml": 2.0337616378146297,
+      "salary_per_match_eur": 419970,
+      "salary_season_eur": 15958860,
+      "metrics": {
+        "KP_90_pred": 2.524439706642693,
+        "Pass_pct_pred": 85.53386386721554,
+        "PrgP_90_pred": 7.881853521746464,
+        "Ast_90_pred": 0.2426355237128248
+      },
+      "in_main": true,
+      "in_bench": false
+    },
+    {
+      "id": 19,
+      "player": "Ferrán Torres",
+      "pos": "FW",
+      "age_next": 24,
+      "min_pred": 1427.7995097065937,
+      "rating": 0.6387486936697723,
+      "S_ml": 0.7317421600988648,
+      "salary_per_match_eur": 249819,
+      "salary_season_eur": 9493122,
+      "metrics": {
+        "Gls_90_pred": 0.3797876219934997,
+        "SoT_pct_pred": 40.41369261579906,
+        "Ast_90_pred": 0.1632021599920119
+      },
+      "in_main": true,
+      "in_bench": false
+    },
+    {
+      "id": 20,
+      "player": "João Félix",
+      "pos": "FW",
+      "age_next": 24,
+      "min_pred": 1551.3612390026506,
+      "rating": 0.4850039406745133,
+      "S_ml": 0.4280396685195586,
+      "salary_per_match_eur": 271654,
+      "salary_season_eur": 10322852,
+      "metrics": {
+        "Gls_90_pred": 0.4052984170733337,
+        "SoT_pct_pred": 36.44213830947075,
+        "Ast_90_pred": 0.1827843108275648
+      },
+      "in_main": false,
+      "in_bench": false
+    },
+    {
+      "id": 21,
+      "player": "Lamine Yamal",
+      "pos": "FW",
+      "age_next": 17,
+      "min_pred": 1737.7254831269947,
+      "rating": 0.31934498924446497,
+      "S_ml": -0.0727890497561056,
+      "salary_per_match_eur": 215039,
+      "salary_season_eur": 8171482,
+      "metrics": {
+        "Gls_90_pred": 0.2309290074112356,
+        "SoT_pct_pred": 34.65741663094488,
+        "Ast_90_pred": 0.2238458424610208
+      },
+      "in_main": false,
+      "in_bench": false
+    },
+    {
+      "id": 22,
+      "player": "Raphinha",
+      "pos": "FW",
+      "age_next": 27,
+      "min_pred": 1596.762612830089,
+      "rating": 0.5719680305326538,
+      "S_ml": 0.7293637867904931,
+      "salary_per_match_eur": 132774,
+      "salary_season_eur": 5045412,
+      "metrics": {
+        "Gls_90_pred": 0.4433693390174651,
+        "SoT_pct_pred": 35.20133952787622,
+        "Ast_90_pred": 0.2291786646202001
+      },
+      "in_main": false,
+      "in_bench": true
+    },
+    {
+      "id": 23,
+      "player": "Robert Lewandowski",
+      "pos": "FW",
+      "age_next": 35,
+      "min_pred": 2206.6151167200223,
+      "rating": 0.7860722405944345,
+      "S_ml": 1.2436728004896684,
+      "salary_per_match_eur": 457997,
+      "salary_season_eur": 17403886,
+      "metrics": {
+        "Gls_90_pred": 0.5727961611800825,
+        "SoT_pct_pred": 40.391504058149394,
+        "Ast_90_pred": 0.148112128463648
+      },
+      "in_main": true,
+      "in_bench": false
+    },
+    {
+      "id": 24,
+      "player": "Vitor Roque",
+      "pos": "FW",
+      "age_next": 19,
+      "min_pred": 938.243223749883,
+      "rating": 0.27753153527647145,
+      "S_ml": -0.2195674611413504,
+      "salary_per_match_eur": 394545,
+      "salary_season_eur": 14992710,
+      "metrics": {
+        "Gls_90_pred": 0.3455514152808612,
+        "SoT_pct_pred": 37.52007674081468,
+        "Ast_90_pred": 0.1021009079465076
+      },
+      "in_main": false,
+      "in_bench": false
+    }
+  ],
+  "main_squad": {
+    "player_ids": [
+      1,
+      5,
+      6,
+      9,
+      10,
+      12,
+      16,
+      17,
+      18,
+      19,
+      23
+    ],
+    "by_position": {
+      "GK": [
+        1
+      ],
+      "DF": [
+        9,
+        10,
+        6,
+        5
+      ],
+      "MF": [
+        18,
+        12,
+        16,
+        17
+      ],
+      "FW": [
+        23,
+        19
+      ]
+    },
+    "Z": 7.485929686184365,
+    "cost_eur": 120679868,
+    "budget_binding": true
+  },
+  "bench": {
+    "GK": 0,
+    "DF": 3,
+    "MF": 14,
+    "FW": 22
+  },
+  "runs": [
+    {
+      "run": 0,
+      "removed_id": 1,
+      "removed_pos": "GK",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            0,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            0,
+            14
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 6.494071945923878,
+          "cost_eur": 119096636,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.9918577402604871,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            0,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            0
+          ],
+          "dropped_ids": [],
+          "Z": 6.485929686184365,
+          "cost_eur": 109309622,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 1.0,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            0,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            0
+          ],
+          "dropped_ids": [],
+          "Z": 6.485929686184365,
+          "cost_eur": 109309622,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 1.0,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 1,
+      "removed_id": 18,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 2,
+      "removed_id": 17,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3,
+            14
+          ],
+          "dropped_ids": [
+            5
+          ],
+          "Z": 7.4723223476070935,
+          "cost_eur": 123496998,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.013607338577271477,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": false
+        },
+        "C": {
+          "feasible": false
+        }
+      }
+    },
+    {
+      "run": 3,
+      "removed_id": 10,
+      "removed_pos": "DF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 4,
+      "removed_id": 10,
+      "removed_pos": "DF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 5,
+      "removed_id": 19,
+      "removed_pos": "FW",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            14,
+            22
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 7.42729128278676,
+          "cost_eur": 126019172,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.05863840339760529,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.419149023047247,
+          "cost_eur": 116232158,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.06678066313711817,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.419149023047247,
+          "cost_eur": 116232158,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.06678066313711817,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 6,
+      "removed_id": 1,
+      "removed_pos": "GK",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            0,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            0,
+            14
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 6.494071945923878,
+          "cost_eur": 119096636,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.9918577402604871,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            0,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            0
+          ],
+          "dropped_ids": [],
+          "Z": 6.485929686184365,
+          "cost_eur": 109309622,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 1.0,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            0,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            0
+          ],
+          "dropped_ids": [],
+          "Z": 6.485929686184365,
+          "cost_eur": 109309622,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 1.0,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 7,
+      "removed_id": 17,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3,
+            14
+          ],
+          "dropped_ids": [
+            5
+          ],
+          "Z": 7.4723223476070935,
+          "cost_eur": 123496998,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.013607338577271477,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": false
+        },
+        "C": {
+          "feasible": false
+        }
+      }
+    },
+    {
+      "run": 8,
+      "removed_id": 6,
+      "removed_pos": "DF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.4293265332557805,
+          "cost_eur": 126540684,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.05660315292858442,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.4293265332557805,
+          "cost_eur": 126540684,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.05660315292858442,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.4293265332557805,
+          "cost_eur": 126540684,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.05660315292858442,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 9,
+      "removed_id": 5,
+      "removed_pos": "DF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3,
+            14
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 7.4723223476070935,
+          "cost_eur": 123496998,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.013607338577271477,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.464180087867581,
+          "cost_eur": 113709984,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.021749598316784358,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.464180087867581,
+          "cost_eur": 113709984,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.021749598316784358,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 10,
+      "removed_id": 12,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            14,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.212167186819462,
+          "cost_eur": 120376400,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2737624993649028,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            14,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.212167186819462,
+          "cost_eur": 120376400,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2737624993649028,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            14,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.212167186819462,
+          "cost_eur": 120376400,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2737624993649028,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 11,
+      "removed_id": 23,
+      "removed_pos": "FW",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            19,
+            22
+          ],
+          "added_ids": [
+            14,
+            22
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 7.279967735862097,
+          "cost_eur": 118108408,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.20596195032226827,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            22
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.271825476122585,
+          "cost_eur": 108321394,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.21410421006178026,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            22
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.271825476122585,
+          "cost_eur": 108321394,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.21410421006178026,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 12,
+      "removed_id": 18,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 13,
+      "removed_id": 18,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 14,
+      "removed_id": 17,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3,
+            14
+          ],
+          "dropped_ids": [
+            5
+          ],
+          "Z": 7.4723223476070935,
+          "cost_eur": 123496998,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.013607338577271477,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": false
+        },
+        "C": {
+          "feasible": false
+        }
+      }
+    },
+    {
+      "run": 15,
+      "removed_id": 18,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 16,
+      "removed_id": 12,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            14,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.212167186819462,
+          "cost_eur": 120376400,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2737624993649028,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            14,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.212167186819462,
+          "cost_eur": 120376400,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2737624993649028,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            14,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.212167186819462,
+          "cost_eur": 120376400,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2737624993649028,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 17,
+      "removed_id": 5,
+      "removed_pos": "DF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3,
+            14
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 7.4723223476070935,
+          "cost_eur": 123496998,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.013607338577271477,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.464180087867581,
+          "cost_eur": 113709984,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.021749598316784358,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.464180087867581,
+          "cost_eur": 113709984,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.021749598316784358,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 18,
+      "removed_id": 19,
+      "removed_pos": "FW",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            14,
+            22
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 7.42729128278676,
+          "cost_eur": 126019172,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.05863840339760529,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.419149023047247,
+          "cost_eur": 116232158,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.06678066313711817,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.419149023047247,
+          "cost_eur": 116232158,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.06678066313711817,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 19,
+      "removed_id": 10,
+      "removed_pos": "DF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 20,
+      "removed_id": 12,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            14,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.212167186819462,
+          "cost_eur": 120376400,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2737624993649028,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            14,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.212167186819462,
+          "cost_eur": 120376400,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2737624993649028,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            14,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.212167186819462,
+          "cost_eur": 120376400,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2737624993649028,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 21,
+      "removed_id": 10,
+      "removed_pos": "DF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 22,
+      "removed_id": 6,
+      "removed_pos": "DF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.4293265332557805,
+          "cost_eur": 126540684,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.05660315292858442,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.4293265332557805,
+          "cost_eur": 126540684,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.05660315292858442,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.4293265332557805,
+          "cost_eur": 126540684,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.05660315292858442,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 23,
+      "removed_id": 23,
+      "removed_pos": "FW",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            19,
+            22
+          ],
+          "added_ids": [
+            14,
+            22
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 7.279967735862097,
+          "cost_eur": 118108408,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.20596195032226827,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            22
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.271825476122585,
+          "cost_eur": 108321394,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.21410421006178026,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            22
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.271825476122585,
+          "cost_eur": 108321394,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.21410421006178026,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 24,
+      "removed_id": 18,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 25,
+      "removed_id": 17,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3,
+            14
+          ],
+          "dropped_ids": [
+            5
+          ],
+          "Z": 7.4723223476070935,
+          "cost_eur": 123496998,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.013607338577271477,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": false
+        },
+        "C": {
+          "feasible": false
+        }
+      }
+    },
+    {
+      "run": 26,
+      "removed_id": 10,
+      "removed_pos": "DF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 27,
+      "removed_id": 19,
+      "removed_pos": "FW",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            14,
+            22
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 7.42729128278676,
+          "cost_eur": 126019172,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.05863840339760529,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.419149023047247,
+          "cost_eur": 116232158,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.06678066313711817,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.419149023047247,
+          "cost_eur": 116232158,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.06678066313711817,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 28,
+      "removed_id": 12,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            14,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.212167186819462,
+          "cost_eur": 120376400,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2737624993649028,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            14,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.212167186819462,
+          "cost_eur": 120376400,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2737624993649028,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            14,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.212167186819462,
+          "cost_eur": 120376400,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2737624993649028,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 29,
+      "removed_id": 10,
+      "removed_pos": "DF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 30,
+      "removed_id": 10,
+      "removed_pos": "DF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 31,
+      "removed_id": 6,
+      "removed_pos": "DF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.4293265332557805,
+          "cost_eur": 126540684,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.05660315292858442,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.4293265332557805,
+          "cost_eur": 126540684,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.05660315292858442,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.4293265332557805,
+          "cost_eur": 126540684,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.05660315292858442,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 32,
+      "removed_id": 5,
+      "removed_pos": "DF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3,
+            14
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 7.4723223476070935,
+          "cost_eur": 123496998,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.013607338577271477,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.464180087867581,
+          "cost_eur": 113709984,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.021749598316784358,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.464180087867581,
+          "cost_eur": 113709984,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.021749598316784358,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 33,
+      "removed_id": 16,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.270554368853743,
+          "cost_eur": 124071672,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2153753173306221,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.270554368853743,
+          "cost_eur": 124071672,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2153753173306221,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.270554368853743,
+          "cost_eur": 124071672,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2153753173306221,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 34,
+      "removed_id": 19,
+      "removed_pos": "FW",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            14,
+            22
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 7.42729128278676,
+          "cost_eur": 126019172,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.05863840339760529,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.419149023047247,
+          "cost_eur": 116232158,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.06678066313711817,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.419149023047247,
+          "cost_eur": 116232158,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.06678066313711817,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 35,
+      "removed_id": 1,
+      "removed_pos": "GK",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            0,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            0,
+            14
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 6.494071945923878,
+          "cost_eur": 119096636,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.9918577402604871,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            0,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            0
+          ],
+          "dropped_ids": [],
+          "Z": 6.485929686184365,
+          "cost_eur": 109309622,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 1.0,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            0,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            0
+          ],
+          "dropped_ids": [],
+          "Z": 6.485929686184365,
+          "cost_eur": 109309622,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 1.0,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 36,
+      "removed_id": 19,
+      "removed_pos": "FW",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            14,
+            22
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 7.42729128278676,
+          "cost_eur": 126019172,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.05863840339760529,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.419149023047247,
+          "cost_eur": 116232158,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.06678066313711817,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.419149023047247,
+          "cost_eur": 116232158,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.06678066313711817,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 37,
+      "removed_id": 19,
+      "removed_pos": "FW",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            14,
+            22
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 7.42729128278676,
+          "cost_eur": 126019172,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.05863840339760529,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.419149023047247,
+          "cost_eur": 116232158,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.06678066313711817,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.419149023047247,
+          "cost_eur": 116232158,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.06678066313711817,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 38,
+      "removed_id": 9,
+      "removed_pos": "DF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.335066977707394,
+          "cost_eur": 126403998,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.15086270847697136,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.335066977707394,
+          "cost_eur": 126403998,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.15086270847697136,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.335066977707394,
+          "cost_eur": 126403998,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.15086270847697136,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 39,
+      "removed_id": 16,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.270554368853743,
+          "cost_eur": 124071672,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2153753173306221,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.270554368853743,
+          "cost_eur": 124071672,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2153753173306221,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 7.270554368853743,
+          "cost_eur": 124071672,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.2153753173306221,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 40,
+      "removed_id": 5,
+      "removed_pos": "DF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3,
+            14
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 7.4723223476070935,
+          "cost_eur": 123496998,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.013607338577271477,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.464180087867581,
+          "cost_eur": 113709984,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.021749598316784358,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.464180087867581,
+          "cost_eur": 113709984,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.021749598316784358,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 41,
+      "removed_id": 18,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 42,
+      "removed_id": 17,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3,
+            14
+          ],
+          "dropped_ids": [
+            5
+          ],
+          "Z": 7.4723223476070935,
+          "cost_eur": 123496998,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.013607338577271477,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": false
+        },
+        "C": {
+          "feasible": false
+        }
+      }
+    },
+    {
+      "run": 43,
+      "removed_id": 9,
+      "removed_pos": "DF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.335066977707394,
+          "cost_eur": 126403998,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.15086270847697136,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.335066977707394,
+          "cost_eur": 126403998,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.15086270847697136,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.335066977707394,
+          "cost_eur": 126403998,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.15086270847697136,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 44,
+      "removed_id": 1,
+      "removed_pos": "GK",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            0,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            0,
+            14
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 6.494071945923878,
+          "cost_eur": 119096636,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.9918577402604871,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            0,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            0
+          ],
+          "dropped_ids": [],
+          "Z": 6.485929686184365,
+          "cost_eur": 109309622,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 1.0,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            0,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            0
+          ],
+          "dropped_ids": [],
+          "Z": 6.485929686184365,
+          "cost_eur": 109309622,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 1.0,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 45,
+      "removed_id": 23,
+      "removed_pos": "FW",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            19,
+            22
+          ],
+          "added_ids": [
+            14,
+            22
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 7.279967735862097,
+          "cost_eur": 118108408,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.20596195032226827,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            22
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.271825476122585,
+          "cost_eur": 108321394,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.21410421006178026,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            19,
+            22
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.271825476122585,
+          "cost_eur": 108321394,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.21410421006178026,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 46,
+      "removed_id": 10,
+      "removed_pos": "DF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            5,
+            6,
+            9,
+            12,
+            16,
+            17,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3
+          ],
+          "dropped_ids": [],
+          "Z": 7.344237201523381,
+          "cost_eur": 119225190,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.14169248466098416,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 47,
+      "removed_id": 19,
+      "removed_pos": "FW",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            14,
+            22
+          ],
+          "dropped_ids": [
+            17
+          ],
+          "Z": 7.42729128278676,
+          "cost_eur": 126019172,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.05863840339760529,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.419149023047247,
+          "cost_eur": 116232158,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.06678066313711817,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            16,
+            17,
+            18,
+            22,
+            23
+          ],
+          "added_ids": [
+            22
+          ],
+          "dropped_ids": [],
+          "Z": 7.419149023047247,
+          "cost_eur": 116232158,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.06678066313711817,
+          "budget_binding": false
+        }
+      }
+    },
+    {
+      "run": 48,
+      "removed_id": 17,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            3,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            18,
+            19,
+            23
+          ],
+          "added_ids": [
+            3,
+            14
+          ],
+          "dropped_ids": [
+            5
+          ],
+          "Z": 7.4723223476070935,
+          "cost_eur": 123496998,
+          "kappa": 9,
+          "delta": 1,
+          "dZ": 0.013607338577271477,
+          "budget_binding": true
+        },
+        "B": {
+          "feasible": false
+        },
+        "C": {
+          "feasible": false
+        }
+      }
+    },
+    {
+      "run": 49,
+      "removed_id": 18,
+      "removed_pos": "MF",
+      "variants": {
+        "A": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        },
+        "B": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        },
+        "C": {
+          "feasible": true,
+          "player_ids": [
+            1,
+            5,
+            6,
+            9,
+            10,
+            12,
+            14,
+            16,
+            17,
+            19,
+            23
+          ],
+          "added_ids": [
+            14
+          ],
+          "dropped_ids": [],
+          "Z": 6.996513853482735,
+          "cost_eur": 118649452,
+          "kappa": 10,
+          "delta": 0,
+          "dZ": 0.4894158327016296,
+          "budget_binding": false
+        }
+      }
+    }
+  ],
+  "summary": {
+    "by_variant": {
+      "A": {
+        "share_delta0": 0.52,
+        "mean_delta": 0.48,
+        "mean_dZ": 0.23377290471249076,
+        "share_feasible": 1.0
+      },
+      "B": {
+        "share_delta0": 1.0,
+        "mean_delta": 0.0,
+        "mean_dZ": 0.2671264063516395,
+        "share_feasible": 0.88
+      },
+      "C": {
+        "share_delta0": 1.0,
+        "mean_delta": 0.0,
+        "mean_dZ": 0.2671264063516395,
+        "share_feasible": 0.88
+      }
+    },
+    "by_removed_pos": {
+      "GK": {
+        "share_delta0": 0.0,
+        "mean_delta": 1.0
+      },
+      "DF": {
+        "share_delta0": 0.7647058823529411,
+        "mean_delta": 0.23529411764705882
+      },
+      "MF": {
+        "share_delta0": 0.6842105263157895,
+        "mean_delta": 0.3157894736842105
+      },
+      "FW": {
+        "share_delta0": 0.0,
+        "mean_delta": 1.0
+      }
+    },
+    "share_budget_binding": 0.38
+  },
+  "scenarios_summary": [
+    {
+      "scenario_id": 0,
+      "salary_seed": 42,
+      "budget_share": 0.75,
+      "budget_eur": 126888441,
+      "Z": 7.485929686184365,
+      "cost_eur": 120679868,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.48
+    },
+    {
+      "scenario_id": 1,
+      "salary_seed": 42,
+      "budget_share": 0.5,
+      "budget_eur": 84592294,
+      "Z": 6.082503227987809,
+      "cost_eur": 84584162,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.2777777777777778
+    },
+    {
+      "scenario_id": 2,
+      "salary_seed": 43,
+      "budget_share": 0.5,
+      "budget_eur": 79249969,
+      "Z": 6.2940769740316584,
+      "cost_eur": 79182728,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 1.48
+    },
+    {
+      "scenario_id": 3,
+      "salary_seed": 44,
+      "budget_share": 0.5,
+      "budget_eur": 81567038,
+      "Z": 7.352379461262894,
+      "cost_eur": 77280828,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.54
+    },
+    {
+      "scenario_id": 4,
+      "salary_seed": 45,
+      "budget_share": 0.5,
+      "budget_eur": 82659690,
+      "Z": null,
+      "cost_eur": null,
+      "budget_binding": null,
+      "share_delta0_B": null,
+      "mean_delta_A": null
+    },
+    {
+      "scenario_id": 5,
+      "salary_seed": 46,
+      "budget_share": 0.5,
+      "budget_eur": 82465073,
+      "Z": 5.704696635834271,
+      "cost_eur": 81943846,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.75
+    },
+    {
+      "scenario_id": 6,
+      "salary_seed": 47,
+      "budget_share": 0.5,
+      "budget_eur": 82385045,
+      "Z": 6.457701851145846,
+      "cost_eur": 81654362,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 1.24
+    },
+    {
+      "scenario_id": 7,
+      "salary_seed": 48,
+      "budget_share": 0.5,
+      "budget_eur": 81283596,
+      "Z": null,
+      "cost_eur": null,
+      "budget_binding": null,
+      "share_delta0_B": null,
+      "mean_delta_A": null
+    },
+    {
+      "scenario_id": 8,
+      "salary_seed": 49,
+      "budget_share": 0.5,
+      "budget_eur": 77767304,
+      "Z": 7.0960029903683965,
+      "cost_eur": 77060200,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 1.32
+    },
+    {
+      "scenario_id": 9,
+      "salary_seed": 50,
+      "budget_share": 0.5,
+      "budget_eur": 86211303,
+      "Z": 6.778505226451191,
+      "cost_eur": 85403100,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.5
+    },
+    {
+      "scenario_id": 10,
+      "salary_seed": 51,
+      "budget_share": 0.5,
+      "budget_eur": 82240987,
+      "Z": 6.500627811887276,
+      "cost_eur": 81245558,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.62
+    },
+    {
+      "scenario_id": 11,
+      "salary_seed": 52,
+      "budget_share": 0.5,
+      "budget_eur": 83022666,
+      "Z": 6.614134149254211,
+      "cost_eur": 82192518,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.8
+    },
+    {
+      "scenario_id": 12,
+      "salary_seed": 53,
+      "budget_share": 0.5,
+      "budget_eur": 86478994,
+      "Z": 6.712741622561252,
+      "cost_eur": 85647402,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.25
+    },
+    {
+      "scenario_id": 13,
+      "salary_seed": 54,
+      "budget_share": 0.5,
+      "budget_eur": 81855610,
+      "Z": 6.696648906267974,
+      "cost_eur": 80658686,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.92
+    },
+    {
+      "scenario_id": 14,
+      "salary_seed": 55,
+      "budget_share": 0.5,
+      "budget_eur": 82927514,
+      "Z": 6.047985880390576,
+      "cost_eur": 82615686,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 15,
+      "salary_seed": 56,
+      "budget_share": 0.5,
+      "budget_eur": 78917336,
+      "Z": 6.43173717829254,
+      "cost_eur": 77645704,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.88
+    },
+    {
+      "scenario_id": 16,
+      "salary_seed": 57,
+      "budget_share": 0.5,
+      "budget_eur": 75990728,
+      "Z": 5.3318822866312505,
+      "cost_eur": 75039360,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.9545454545454546
+    },
+    {
+      "scenario_id": 17,
+      "salary_seed": 58,
+      "budget_share": 0.5,
+      "budget_eur": 86842654,
+      "Z": 5.846648527141166,
+      "cost_eur": 86321598,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.95
+    },
+    {
+      "scenario_id": 18,
+      "salary_seed": 59,
+      "budget_share": 0.5,
+      "budget_eur": 90531960,
+      "Z": 6.7353118748236405,
+      "cost_eur": 88820630,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 1.1914893617021276
+    },
+    {
+      "scenario_id": 19,
+      "salary_seed": 60,
+      "budget_share": 0.5,
+      "budget_eur": 95615752,
+      "Z": 7.437468792995292,
+      "cost_eur": 93027952,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.68
+    },
+    {
+      "scenario_id": 20,
+      "salary_seed": 61,
+      "budget_share": 0.5,
+      "budget_eur": 86408067,
+      "Z": null,
+      "cost_eur": null,
+      "budget_binding": null,
+      "share_delta0_B": null,
+      "mean_delta_A": null
+    },
+    {
+      "scenario_id": 21,
+      "salary_seed": 42,
+      "budget_share": 0.6,
+      "budget_eur": 101510752,
+      "Z": 7.2500758778058,
+      "cost_eur": 101351510,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.9
+    },
+    {
+      "scenario_id": 22,
+      "salary_seed": 43,
+      "budget_share": 0.6,
+      "budget_eur": 95099962,
+      "Z": 7.051311161342972,
+      "cost_eur": 93852932,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.6
+    },
+    {
+      "scenario_id": 23,
+      "salary_seed": 44,
+      "budget_share": 0.6,
+      "budget_eur": 97880445,
+      "Z": 7.494071945923878,
+      "cost_eur": 89501552,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.16
+    },
+    {
+      "scenario_id": 24,
+      "salary_seed": 45,
+      "budget_share": 0.6,
+      "budget_eur": 99191628,
+      "Z": null,
+      "cost_eur": null,
+      "budget_binding": null,
+      "share_delta0_B": null,
+      "mean_delta_A": null
+    },
+    {
+      "scenario_id": 25,
+      "salary_seed": 46,
+      "budget_share": 0.6,
+      "budget_eur": 98958087,
+      "Z": 7.053382058075803,
+      "cost_eur": 95796898,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 1.12
+    },
+    {
+      "scenario_id": 26,
+      "salary_seed": 47,
+      "budget_share": 0.6,
+      "budget_eur": 98862054,
+      "Z": 7.244884270314927,
+      "cost_eur": 97037142,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.78
+    },
+    {
+      "scenario_id": 27,
+      "salary_seed": 48,
+      "budget_share": 0.6,
+      "budget_eur": 97540315,
+      "Z": 6.838091758239022,
+      "cost_eur": 97493750,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 1.08
+    },
+    {
+      "scenario_id": 28,
+      "salary_seed": 49,
+      "budget_share": 0.6,
+      "budget_eur": 93320764,
+      "Z": 7.494071945923878,
+      "cost_eur": 92213498,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.18
+    },
+    {
+      "scenario_id": 29,
+      "salary_seed": 50,
+      "budget_share": 0.6,
+      "budget_eur": 103453563,
+      "Z": 7.485929686184365,
+      "cost_eur": 96839580,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.28
+    },
+    {
+      "scenario_id": 30,
+      "salary_seed": 51,
+      "budget_share": 0.6,
+      "budget_eur": 98689184,
+      "Z": 7.198634708267635,
+      "cost_eur": 98376642,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 1.38
+    },
+    {
+      "scenario_id": 31,
+      "salary_seed": 52,
+      "budget_share": 0.6,
+      "budget_eur": 99627199,
+      "Z": 7.097756760208554,
+      "cost_eur": 99031154,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 1.22
+    },
+    {
+      "scenario_id": 32,
+      "salary_seed": 53,
+      "budget_share": 0.6,
+      "budget_eur": 103774792,
+      "Z": 7.494071945923878,
+      "cost_eur": 99398348,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.36
+    },
+    {
+      "scenario_id": 33,
+      "salary_seed": 54,
+      "budget_share": 0.6,
+      "budget_eur": 98226732,
+      "Z": 7.213092523518517,
+      "cost_eur": 98070438,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 1.46
+    },
+    {
+      "scenario_id": 34,
+      "salary_seed": 55,
+      "budget_share": 0.6,
+      "budget_eur": 99513016,
+      "Z": 7.051736068748243,
+      "cost_eur": 98253332,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.84
+    },
+    {
+      "scenario_id": 35,
+      "salary_seed": 56,
+      "budget_share": 0.6,
+      "budget_eur": 94700803,
+      "Z": 7.088770729601579,
+      "cost_eur": 94003678,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 1.18
+    },
+    {
+      "scenario_id": 36,
+      "salary_seed": 57,
+      "budget_share": 0.6,
+      "budget_eur": 91188873,
+      "Z": 6.751140882717847,
+      "cost_eur": 90064446,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 1.16
+    },
+    {
+      "scenario_id": 37,
+      "salary_seed": 58,
+      "budget_share": 0.6,
+      "budget_eur": 104211184,
+      "Z": 6.670402839816431,
+      "cost_eur": 103993156,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 1.02
+    },
+    {
+      "scenario_id": 38,
+      "salary_seed": 59,
+      "budget_share": 0.6,
+      "budget_eur": 108638352,
+      "Z": 7.2723631627261955,
+      "cost_eur": 107075298,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 1.1
+    },
+    {
+      "scenario_id": 39,
+      "salary_seed": 60,
+      "budget_share": 0.6,
+      "budget_eur": 114738902,
+      "Z": 7.494071945923878,
+      "cost_eur": 108443032,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.02
+    },
+    {
+      "scenario_id": 40,
+      "salary_seed": 61,
+      "budget_share": 0.6,
+      "budget_eur": 103689680,
+      "Z": 6.937325642137333,
+      "cost_eur": 102319370,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.5833333333333334
+    },
+    {
+      "scenario_id": 41,
+      "salary_seed": 42,
+      "budget_share": 0.7,
+      "budget_eur": 118429211,
+      "Z": 7.464180087867581,
+      "cost_eur": 113709984,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.56
+    },
+    {
+      "scenario_id": 42,
+      "salary_seed": 43,
+      "budget_share": 0.7,
+      "budget_eur": 110949956,
+      "Z": 7.352379461262894,
+      "cost_eur": 106219196,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.44
+    },
+    {
+      "scenario_id": 43,
+      "salary_seed": 44,
+      "budget_share": 0.7,
+      "budget_eur": 114193853,
+      "Z": 7.494071945923878,
+      "cost_eur": 89501552,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 44,
+      "salary_seed": 45,
+      "budget_share": 0.7,
+      "budget_eur": 115723566,
+      "Z": 7.10296292947428,
+      "cost_eur": 113402640,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 1.0
+    },
+    {
+      "scenario_id": 45,
+      "salary_seed": 46,
+      "budget_share": 0.7,
+      "budget_eur": 115451102,
+      "Z": 7.335066977707394,
+      "cost_eur": 113915222,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 1.18
+    },
+    {
+      "scenario_id": 46,
+      "salary_seed": 47,
+      "budget_share": 0.7,
+      "budget_eur": 115339063,
+      "Z": 7.446442182450086,
+      "cost_eur": 109145538,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.5
+    },
+    {
+      "scenario_id": 47,
+      "salary_seed": 48,
+      "budget_share": 0.7,
+      "budget_eur": 113797034,
+      "Z": 7.494071945923878,
+      "cost_eur": 106651104,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.16
+    },
+    {
+      "scenario_id": 48,
+      "salary_seed": 49,
+      "budget_share": 0.7,
+      "budget_eur": 108874225,
+      "Z": 7.494071945923878,
+      "cost_eur": 92213498,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 49,
+      "salary_seed": 50,
+      "budget_share": 0.7,
+      "budget_eur": 120695824,
+      "Z": 7.494071945923878,
+      "cost_eur": 106094784,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 50,
+      "salary_seed": 51,
+      "budget_share": 0.7,
+      "budget_eur": 115137381,
+      "Z": 7.494071945923878,
+      "cost_eur": 112837694,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.08
+    },
+    {
+      "scenario_id": 51,
+      "salary_seed": 52,
+      "budget_share": 0.7,
+      "budget_eur": 116231732,
+      "Z": 7.42729128278676,
+      "cost_eur": 112796768,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.68
+    },
+    {
+      "scenario_id": 52,
+      "salary_seed": 53,
+      "budget_share": 0.7,
+      "budget_eur": 121070591,
+      "Z": 7.494071945923878,
+      "cost_eur": 99398348,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 53,
+      "salary_seed": 54,
+      "budget_share": 0.7,
+      "budget_eur": 114597854,
+      "Z": 7.437468792995292,
+      "cost_eur": 113721004,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.92
+    },
+    {
+      "scenario_id": 54,
+      "salary_seed": 55,
+      "budget_share": 0.7,
+      "budget_eur": 116098519,
+      "Z": 7.403446368098773,
+      "cost_eur": 115386924,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 1.46
+    },
+    {
+      "scenario_id": 55,
+      "salary_seed": 56,
+      "budget_share": 0.7,
+      "budget_eur": 110484270,
+      "Z": 7.3898390295215,
+      "cost_eur": 102742614,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.52
+    },
+    {
+      "scenario_id": 56,
+      "salary_seed": 57,
+      "budget_share": 0.7,
+      "budget_eur": 106387019,
+      "Z": 7.3898390295215,
+      "cost_eur": 105326804,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.58
+    },
+    {
+      "scenario_id": 57,
+      "salary_seed": 58,
+      "budget_share": 0.7,
+      "budget_eur": 121579715,
+      "Z": 7.259718632968768,
+      "cost_eur": 121278976,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 1.32
+    },
+    {
+      "scenario_id": 58,
+      "salary_seed": 59,
+      "budget_share": 0.7,
+      "budget_eur": 126744743,
+      "Z": 7.485929686184365,
+      "cost_eur": 124477740,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.24
+    },
+    {
+      "scenario_id": 59,
+      "salary_seed": 60,
+      "budget_share": 0.7,
+      "budget_eur": 133862052,
+      "Z": 7.494071945923878,
+      "cost_eur": 108443032,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 60,
+      "salary_seed": 61,
+      "budget_share": 0.7,
+      "budget_eur": 120971293,
+      "Z": 7.446442182450086,
+      "cost_eur": 119573156,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.54
+    },
+    {
+      "scenario_id": 61,
+      "salary_seed": 42,
+      "budget_share": 0.8,
+      "budget_eur": 135347670,
+      "Z": 7.494071945923878,
+      "cost_eur": 130466882,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.3
+    },
+    {
+      "scenario_id": 62,
+      "salary_seed": 43,
+      "budget_share": 0.8,
+      "budget_eur": 126799950,
+      "Z": 7.494071945923878,
+      "cost_eur": 121512410,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 63,
+      "salary_seed": 44,
+      "budget_share": 0.8,
+      "budget_eur": 130507260,
+      "Z": 7.494071945923878,
+      "cost_eur": 89501552,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 64,
+      "salary_seed": 45,
+      "budget_share": 0.8,
+      "budget_eur": 132255504,
+      "Z": 7.485929686184365,
+      "cost_eur": 126468674,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.48
+    },
+    {
+      "scenario_id": 65,
+      "salary_seed": 46,
+      "budget_share": 0.8,
+      "budget_eur": 131944116,
+      "Z": 7.485929686184365,
+      "cost_eur": 128143296,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.76
+    },
+    {
+      "scenario_id": 66,
+      "salary_seed": 47,
+      "budget_share": 0.8,
+      "budget_eur": 131816072,
+      "Z": 7.494071945923878,
+      "cost_eur": 115564612,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 67,
+      "salary_seed": 48,
+      "budget_share": 0.8,
+      "budget_eur": 130053753,
+      "Z": 7.494071945923878,
+      "cost_eur": 106651104,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 68,
+      "salary_seed": 49,
+      "budget_share": 0.8,
+      "budget_eur": 124427686,
+      "Z": 7.494071945923878,
+      "cost_eur": 92213498,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 69,
+      "salary_seed": 50,
+      "budget_share": 0.8,
+      "budget_eur": 137938084,
+      "Z": 7.494071945923878,
+      "cost_eur": 106094784,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 70,
+      "salary_seed": 51,
+      "budget_share": 0.8,
+      "budget_eur": 131585579,
+      "Z": 7.494071945923878,
+      "cost_eur": 112837694,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 71,
+      "salary_seed": 52,
+      "budget_share": 0.8,
+      "budget_eur": 132836265,
+      "Z": 7.494071945923878,
+      "cost_eur": 127446338,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.12
+    },
+    {
+      "scenario_id": 72,
+      "salary_seed": 53,
+      "budget_share": 0.8,
+      "budget_eur": 138366390,
+      "Z": 7.494071945923878,
+      "cost_eur": 99398348,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 73,
+      "salary_seed": 54,
+      "budget_share": 0.8,
+      "budget_eur": 130968976,
+      "Z": 7.494071945923878,
+      "cost_eur": 119282418,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 74,
+      "salary_seed": 55,
+      "budget_share": 0.8,
+      "budget_eur": 132684022,
+      "Z": 7.494071945923878,
+      "cost_eur": 119403334,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 75,
+      "salary_seed": 56,
+      "budget_share": 0.8,
+      "budget_eur": 126267737,
+      "Z": 7.4723223476070935,
+      "cost_eur": 112452412,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.32
+    },
+    {
+      "scenario_id": 76,
+      "salary_seed": 57,
+      "budget_share": 0.8,
+      "budget_eur": 121585164,
+      "Z": 7.4723223476070935,
+      "cost_eur": 116413798,
+      "budget_binding": true,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.54
+    },
+    {
+      "scenario_id": 77,
+      "salary_seed": 58,
+      "budget_share": 0.8,
+      "budget_eur": 138948246,
+      "Z": 7.494071945923878,
+      "cost_eur": 132091002,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 78,
+      "salary_seed": 59,
+      "budget_share": 0.8,
+      "budget_eur": 144851136,
+      "Z": 7.494071945923878,
+      "cost_eur": 137030774,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.26
+    },
+    {
+      "scenario_id": 79,
+      "salary_seed": 60,
+      "budget_share": 0.8,
+      "budget_eur": 152985203,
+      "Z": 7.494071945923878,
+      "cost_eur": 108443032,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 80,
+      "salary_seed": 61,
+      "budget_share": 0.8,
+      "budget_eur": 138252907,
+      "Z": 7.494071945923878,
+      "cost_eur": 127838574,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 81,
+      "salary_seed": 42,
+      "budget_share": 0.9,
+      "budget_eur": 152266129,
+      "Z": 7.494071945923878,
+      "cost_eur": 130466882,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 82,
+      "salary_seed": 43,
+      "budget_share": 0.9,
+      "budget_eur": 142649944,
+      "Z": 7.494071945923878,
+      "cost_eur": 121512410,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 83,
+      "salary_seed": 44,
+      "budget_share": 0.9,
+      "budget_eur": 146820668,
+      "Z": 7.494071945923878,
+      "cost_eur": 89501552,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 84,
+      "salary_seed": 45,
+      "budget_share": 0.9,
+      "budget_eur": 148787442,
+      "Z": 7.494071945923878,
+      "cost_eur": 132576148,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 85,
+      "salary_seed": 46,
+      "budget_share": 0.9,
+      "budget_eur": 148437131,
+      "Z": 7.494071945923878,
+      "cost_eur": 133077178,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 86,
+      "salary_seed": 47,
+      "budget_share": 0.9,
+      "budget_eur": 148293081,
+      "Z": 7.494071945923878,
+      "cost_eur": 115564612,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 87,
+      "salary_seed": 48,
+      "budget_share": 0.9,
+      "budget_eur": 146310472,
+      "Z": 7.494071945923878,
+      "cost_eur": 106651104,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 88,
+      "salary_seed": 49,
+      "budget_share": 0.9,
+      "budget_eur": 139981147,
+      "Z": 7.494071945923878,
+      "cost_eur": 92213498,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 89,
+      "salary_seed": 50,
+      "budget_share": 0.9,
+      "budget_eur": 155180345,
+      "Z": 7.494071945923878,
+      "cost_eur": 106094784,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 90,
+      "salary_seed": 51,
+      "budget_share": 0.9,
+      "budget_eur": 148033776,
+      "Z": 7.494071945923878,
+      "cost_eur": 112837694,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 91,
+      "salary_seed": 52,
+      "budget_share": 0.9,
+      "budget_eur": 149440798,
+      "Z": 7.494071945923878,
+      "cost_eur": 127446338,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 92,
+      "salary_seed": 53,
+      "budget_share": 0.9,
+      "budget_eur": 155662189,
+      "Z": 7.494071945923878,
+      "cost_eur": 99398348,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 93,
+      "salary_seed": 54,
+      "budget_share": 0.9,
+      "budget_eur": 147340098,
+      "Z": 7.494071945923878,
+      "cost_eur": 119282418,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 94,
+      "salary_seed": 55,
+      "budget_share": 0.9,
+      "budget_eur": 149269525,
+      "Z": 7.494071945923878,
+      "cost_eur": 119403334,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 95,
+      "salary_seed": 56,
+      "budget_share": 0.9,
+      "budget_eur": 142051204,
+      "Z": 7.494071945923878,
+      "cost_eur": 128458962,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 96,
+      "salary_seed": 57,
+      "budget_share": 0.9,
+      "budget_eur": 136783310,
+      "Z": 7.494071945923878,
+      "cost_eur": 122606544,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 97,
+      "salary_seed": 58,
+      "budget_share": 0.9,
+      "budget_eur": 156316777,
+      "Z": 7.494071945923878,
+      "cost_eur": 132091002,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 98,
+      "salary_seed": 59,
+      "budget_share": 0.9,
+      "budget_eur": 162957528,
+      "Z": 7.494071945923878,
+      "cost_eur": 137030774,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 99,
+      "salary_seed": 60,
+      "budget_share": 0.9,
+      "budget_eur": 172108353,
+      "Z": 7.494071945923878,
+      "cost_eur": 108443032,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 100,
+      "salary_seed": 61,
+      "budget_share": 0.9,
+      "budget_eur": 155534520,
+      "Z": 7.494071945923878,
+      "cost_eur": 127838574,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 101,
+      "salary_seed": 42,
+      "budget_share": 1.0,
+      "budget_eur": 169184588,
+      "Z": 7.494071945923878,
+      "cost_eur": 130466882,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 102,
+      "salary_seed": 43,
+      "budget_share": 1.0,
+      "budget_eur": 158499938,
+      "Z": 7.494071945923878,
+      "cost_eur": 121512410,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 103,
+      "salary_seed": 44,
+      "budget_share": 1.0,
+      "budget_eur": 163134076,
+      "Z": 7.494071945923878,
+      "cost_eur": 89501552,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 104,
+      "salary_seed": 45,
+      "budget_share": 1.0,
+      "budget_eur": 165319380,
+      "Z": 7.494071945923878,
+      "cost_eur": 132576148,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 105,
+      "salary_seed": 46,
+      "budget_share": 1.0,
+      "budget_eur": 164930146,
+      "Z": 7.494071945923878,
+      "cost_eur": 133077178,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 106,
+      "salary_seed": 47,
+      "budget_share": 1.0,
+      "budget_eur": 164770090,
+      "Z": 7.494071945923878,
+      "cost_eur": 115564612,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 107,
+      "salary_seed": 48,
+      "budget_share": 1.0,
+      "budget_eur": 162567192,
+      "Z": 7.494071945923878,
+      "cost_eur": 106651104,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 108,
+      "salary_seed": 49,
+      "budget_share": 1.0,
+      "budget_eur": 155534608,
+      "Z": 7.494071945923878,
+      "cost_eur": 92213498,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 109,
+      "salary_seed": 50,
+      "budget_share": 1.0,
+      "budget_eur": 172422606,
+      "Z": 7.494071945923878,
+      "cost_eur": 106094784,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 110,
+      "salary_seed": 51,
+      "budget_share": 1.0,
+      "budget_eur": 164481974,
+      "Z": 7.494071945923878,
+      "cost_eur": 112837694,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 111,
+      "salary_seed": 52,
+      "budget_share": 1.0,
+      "budget_eur": 166045332,
+      "Z": 7.494071945923878,
+      "cost_eur": 127446338,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 112,
+      "salary_seed": 53,
+      "budget_share": 1.0,
+      "budget_eur": 172957988,
+      "Z": 7.494071945923878,
+      "cost_eur": 99398348,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 113,
+      "salary_seed": 54,
+      "budget_share": 1.0,
+      "budget_eur": 163711220,
+      "Z": 7.494071945923878,
+      "cost_eur": 119282418,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 114,
+      "salary_seed": 55,
+      "budget_share": 1.0,
+      "budget_eur": 165855028,
+      "Z": 7.494071945923878,
+      "cost_eur": 119403334,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 115,
+      "salary_seed": 56,
+      "budget_share": 1.0,
+      "budget_eur": 157834672,
+      "Z": 7.494071945923878,
+      "cost_eur": 128458962,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 116,
+      "salary_seed": 57,
+      "budget_share": 1.0,
+      "budget_eur": 151981456,
+      "Z": 7.494071945923878,
+      "cost_eur": 122606544,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 117,
+      "salary_seed": 58,
+      "budget_share": 1.0,
+      "budget_eur": 173685308,
+      "Z": 7.494071945923878,
+      "cost_eur": 132091002,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 118,
+      "salary_seed": 59,
+      "budget_share": 1.0,
+      "budget_eur": 181063920,
+      "Z": 7.494071945923878,
+      "cost_eur": 137030774,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 119,
+      "salary_seed": 60,
+      "budget_share": 1.0,
+      "budget_eur": 191231504,
+      "Z": 7.494071945923878,
+      "cost_eur": 108443032,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    },
+    {
+      "scenario_id": 120,
+      "salary_seed": 61,
+      "budget_share": 1.0,
+      "budget_eur": 172816134,
+      "Z": 7.494071945923878,
+      "cost_eur": 127838574,
+      "budget_binding": false,
+      "share_delta0_B": 1.0,
+      "mean_delta_A": 0.0
+    }
+  ]
+}
