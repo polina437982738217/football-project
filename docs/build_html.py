@@ -6,7 +6,7 @@ import json, base64, os
 
 BUDGET_MIN, BUDGET_MAX, BUDGET_DEFAULT = 100, 205, 127   # млн € в год (127 ≈ B из основного сценария ноутбука)
 
-rep = json.load(open("run_report.json", encoding="utf-8"))
+rep = json.load(open("optimization/output/run_report.json", encoding="utf-8"))
 players = [dict(name=c["player"], pos=c["pos"], age=c["age_next"], min=c["min_pred"],
                 rating=c["rating"], s=c["S_ml"], salary=c["salary_per_match_eur"])
            for c in rep["candidates"]]
