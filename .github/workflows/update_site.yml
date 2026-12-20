@@ -1,0 +1,68 @@
+
+name: Update website
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "optimization/output/**/*.json"
+      - "optimization/output/*.json"
+      - "ml/output/**/*.json"
+      - "ml/output/*.json"
+      - "docs/build_html.py"
+      - "docs/template.html"
+      - ".github/workflows/update_site.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-site-main
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Check optimization output
+        id: input
+        shell: bash
+        run: |
+          if [ -s optimization/output/run_report.json ]; then
+            echo "ready=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ready=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::run_report.json is missing or empty. Build skipped."
+          fi
+
+      - name: Build website
+        if: steps.input.outputs.ready == 'true'
+        run: python build_html.py
+        working-directory: docs
+
+      - name: Commit updated website
+        if: steps.input.outputs.ready == 'true'
+        shell: bash
+        run: |
+          if git diff --quiet -- docs/index.html; then
+            echo "Website has not changed."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add docs/index.html
+          git commit -m "Update generated website"
+          git push
